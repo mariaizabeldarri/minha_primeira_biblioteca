@@ -1,0 +1,12 @@
+{
+  "name": "minha-primeira-lib",
+  "version": "1.0.0",
+  "description": "Minha primeira biblioteca em Node.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["helper", "utilidade", "primeira-lib"],
+  "author": "Seu Nome",
+  "license": "MIT"
+}
